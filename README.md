@@ -1,2 +1,0 @@
-# SIMPLE-RID
-Move cheap
